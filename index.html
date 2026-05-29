@@ -1,0 +1,2138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="Meishi Alberta Advanced Diagnostics — A Passion Venture Capital × Alberta initiative. Population-scale real-world data analytics on Hainan's regulated health datasets — enabling clinical studies with statistical power and data-driven decisions partners can defend."/>
+<meta property="og:title" content="Meishi Alberta Advanced Diagnostics"/>
+<meta property="og:description" content="One of Asia's largest linked health datasets — turning clinical questions into statistically significant answers, and intuition into data-driven decisions."/>
+<meta property="og:type" content="website"/>
+<title>Meishi Alberta Advanced Diagnostics — Population-Scale RWD for Statistically Powered Clinical Studies</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Inter:wght@300;400;500;600;700&family=Noto+Serif+SC:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+:root {
+  --cream: #FAF6EE;
+  --cream-2: #F5F0E5;
+  --cream-3: #EFE9DA;
+  --ink: #16140F;
+  --ink-2: #2A2820;
+  --ink-soft: #4A4639;
+  --grey: #6B675A;
+  --grey-2: #8B8779;
+  --line: rgba(22, 20, 15, 0.10);
+  --line-strong: rgba(22, 20, 15, 0.20);
+  --gold: #B89A52;
+  --gold-deep: #9A7F3C;
+  --gold-soft: #C9AC68;
+  --serif: 'Cormorant Garamond', 'Noto Serif SC', Georgia, serif;
+  --sans: 'Inter', 'Noto Sans SC', -apple-system, system-ui, sans-serif;
+}
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-weight: 400;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+body.zh { font-family: 'Noto Sans SC', var(--sans); }
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.025;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* HEADER */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(250, 246, 238, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
+  padding: 18px 6vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.wordmark { display: flex; flex-direction: column; gap: 2px; }
+.wordmark .name {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: clamp(16px, 1.5vw, 20px);
+  line-height: 1;
+  color: var(--ink);
+  letter-spacing: -0.005em;
+}
+body.zh .wordmark .name {
+  font-family: 'Noto Serif SC', var(--serif);
+  font-size: clamp(14px, 1.3vw, 18px);
+}
+.wordmark .sub {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+body.zh .wordmark .sub {
+  font-family: 'Noto Sans SC', var(--sans);
+  letter-spacing: 0.16em;
+}
+
+.header-right { display: flex; align-items: center; gap: 16px; }
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+  list-style: none;
+  margin-right: 8px;
+}
+.nav-links a {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 12px;
+  color: var(--ink-soft);
+  text-decoration: none;
+  transition: color 0.25s;
+}
+.nav-links a:hover { color: var(--gold-deep); }
+
+@media (max-width: 980px) { .nav-links { display: none; } }
+
+.lang-toggle {
+  display: flex;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  padding: 3px;
+  background: rgba(255, 255, 255, 0.4);
+}
+.lang-toggle button {
+  background: transparent;
+  border: none;
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  padding: 7px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.25s;
+  opacity: 0.55;
+}
+.lang-toggle button.active {
+  background: var(--ink);
+  color: var(--cream);
+  opacity: 1;
+}
+
+.btn-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 22px;
+  background: var(--ink);
+  color: var(--cream);
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 13px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: background 0.25s, transform 0.25s;
+}
+.btn-cta:hover { background: var(--ink-2); transform: translateY(-1px); }
+.btn-cta .arrow { width: 14px; height: 14px; transition: transform 0.25s; }
+.btn-cta:hover .arrow { transform: translateX(3px); }
+
+@media (max-width: 700px) {
+  header { padding: 14px 5vw; }
+  .header-right { gap: 10px; }
+  .btn-cta { padding: 11px 16px; font-size: 12px; }
+}
+
+/* HERO */
+.hero {
+  padding: 70px 6vw 90px;
+  position: relative;
+}
+.hero-bg-curve {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  opacity: 0.55;
+}
+.hero-bg-curve svg {
+  position: absolute;
+  top: -10%;
+  right: -20%;
+  width: 80%;
+  height: 120%;
+}
+
+.hero h1 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(44px, 7.6vw, 110px);
+  line-height: 0.98;
+  letter-spacing: -0.018em;
+  color: var(--ink);
+  max-width: 1400px;
+  margin-bottom: 56px;
+  position: relative;
+  z-index: 2;
+}
+body.zh .hero h1 {
+  font-family: 'Noto Serif SC', var(--serif);
+  font-size: clamp(40px, 6.8vw, 92px);
+  line-height: 1.05;
+  letter-spacing: -0.005em;
+}
+.hero h1 em {
+  font-style: italic;
+  font-weight: 500;
+  color: var(--gold);
+}
+body.zh .hero h1 em { font-style: normal; color: var(--gold); }
+
+.hero p.dek {
+  font-family: var(--sans);
+  font-weight: 400;
+  font-size: clamp(17px, 1.5vw, 22px);
+  line-height: 1.55;
+  color: var(--ink-soft);
+  max-width: 700px;
+  margin-bottom: 48px;
+  position: relative;
+  z-index: 2;
+}
+body.zh .hero p.dek { font-family: 'Noto Sans SC', var(--sans); }
+
+/* PARTNERS STRIP */
+.partners-strip {
+  background: var(--cream-2);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 44px 6vw;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+}
+.partner-block {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  position: relative;
+}
+.partner-block:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  top: 8px; bottom: 8px;
+  right: -32px;
+  width: 1px;
+  background: var(--line);
+}
+.partner-block .role {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+body.zh .partner-block .role { font-family: 'Noto Sans SC', var(--sans); letter-spacing: 0.14em; }
+.partner-block .who {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.3;
+  color: var(--ink);
+  letter-spacing: -0.005em;
+}
+body.zh .partner-block .who { font-family: 'Noto Serif SC', var(--serif); font-size: 18px; }
+.partner-block .where {
+  font-family: var(--sans);
+  font-weight: 400;
+  font-size: 13px;
+  color: var(--grey);
+}
+body.zh .partner-block .where { font-family: 'Noto Sans SC', var(--sans); }
+
+@media (max-width: 900px) {
+  .partners-strip { grid-template-columns: 1fr; gap: 28px; }
+  .partner-block::after { display: none !important; }
+}
+
+/* COLLABORATION PARTNERS */
+.collab-strip {
+  background: var(--cream-2);
+  border-bottom: 1px solid var(--line);
+  padding: 40px 6vw 48px;
+}
+.collab-header {
+  display: flex;
+  align-items: baseline;
+  gap: 18px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+}
+.collab-header .rule { width: 36px; height: 1px; background: var(--gold); flex-shrink: 0; align-self: center; }
+.collab-header .role {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+body.zh .collab-header .role { font-family: 'Noto Sans SC', var(--sans); letter-spacing: 0.14em; }
+.collab-header .caption {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 15px;
+  color: var(--grey);
+  letter-spacing: -0.005em;
+}
+body.zh .collab-header .caption { font-family: 'Noto Serif SC', var(--serif); font-style: normal; font-weight: 400; }
+
+.collab-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1px;
+  background: var(--line);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.collab-item {
+  background: var(--cream-2);
+  padding: 22px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: background 0.3s;
+}
+.collab-item:hover { background: var(--cream); }
+.collab-item .num {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  color: var(--gold);
+}
+.collab-item .name {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 1.3;
+  color: var(--ink);
+  letter-spacing: -0.005em;
+}
+body.zh .collab-item .name { font-family: 'Noto Serif SC', var(--serif); font-size: 14px; }
+
+@media (max-width: 1100px) {
+  .collab-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .collab-grid { grid-template-columns: 1fr; }
+}
+
+/* SECTION BASE */
+section {
+  padding: 110px 6vw;
+  position: relative;
+}
+@media (max-width: 700px) {
+  section { padding: 70px 5vw; }
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+.eyebrow .rule { width: 48px; height: 1px; background: var(--gold); }
+.eyebrow .num {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--grey);
+}
+.eyebrow .num .acc { color: var(--gold); margin-right: 8px; }
+body.zh .eyebrow .num { font-family: 'Noto Sans SC', var(--sans); letter-spacing: 0.14em; }
+
+h2 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(36px, 5.4vw, 76px);
+  line-height: 1.0;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin-bottom: 32px;
+  max-width: 1200px;
+}
+body.zh h2 {
+  font-family: 'Noto Serif SC', var(--serif);
+  font-size: clamp(32px, 4.8vw, 64px);
+  line-height: 1.1;
+  letter-spacing: -0.005em;
+}
+h2 em { font-style: italic; color: var(--gold); font-weight: 500; }
+body.zh h2 em { font-style: normal; color: var(--gold); }
+
+.lede {
+  font-family: var(--sans);
+  font-weight: 400;
+  font-size: clamp(16px, 1.3vw, 19px);
+  line-height: 1.6;
+  color: var(--ink-soft);
+  max-width: 760px;
+}
+body.zh .lede { font-family: 'Noto Sans SC', var(--sans); }
+
+/* MISSION */
+.mission-band { background: var(--cream); }
+.mission-quote {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(28px, 3.4vw, 44px);
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  max-width: 1000px;
+  margin-top: 40px;
+  position: relative;
+  padding-left: 32px;
+}
+body.zh .mission-quote {
+  font-family: 'Noto Serif SC', var(--serif);
+  font-style: normal;
+  font-weight: 500;
+  font-size: clamp(24px, 2.8vw, 36px);
+}
+.mission-quote::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 14px;
+  bottom: 14px;
+  width: 3px;
+  background: var(--gold);
+}
+.mission-quote em { color: var(--gold); font-style: italic; font-weight: 500; }
+body.zh .mission-quote em { font-style: normal; color: var(--gold); }
+
+.mission-byline {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--grey);
+  margin-top: 32px;
+  padding-left: 32px;
+}
+body.zh .mission-byline { font-family: 'Noto Sans SC', var(--sans); letter-spacing: 0.14em; }
+
+/* OPPORTUNITY */
+.opp-band { background: var(--cream-2); border-top: 1px solid var(--line); }
+.opp-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  margin-top: 60px;
+  align-items: start;
+}
+.opp-text {
+  font-size: 17px;
+  line-height: 1.7;
+  color: var(--ink-soft);
+}
+body.zh .opp-text { font-family: 'Noto Sans SC', var(--sans); }
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1px;
+  background: var(--line-strong);
+  border: 1px solid var(--line-strong);
+}
+.stat {
+  background: var(--cream);
+  padding: 32px 26px;
+  transition: background 0.3s;
+}
+.stat:hover { background: var(--cream-3); }
+.stat-value {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 56px;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  margin-bottom: 10px;
+}
+.stat-value sup { font-size: 22px; color: var(--gold); font-weight: 500; }
+.stat-label {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-bottom: 10px;
+}
+body.zh .stat-label { font-family: 'Noto Sans SC', var(--sans); letter-spacing: 0.12em; }
+.stat-desc { font-size: 13px; line-height: 1.55; color: var(--grey); }
+body.zh .stat-desc { font-family: 'Noto Sans SC', var(--sans); }
+
+@media (max-width: 900px) {
+  .opp-grid { grid-template-columns: 1fr; gap: 40px; }
+}
+
+/* PROGRAMS */
+.programs-band { background: var(--cream); border-top: 1px solid var(--line); }
+.pillars {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  margin-top: 64px;
+  border-top: 1px solid var(--line-strong);
+  border-bottom: 1px solid var(--line-strong);
+}
+.pillar {
+  padding: 36px 24px 32px;
+  border-right: 1px solid var(--line);
+  position: relative;
+  min-height: 320px;
+  display: flex;
+  flex-direction: column;
+  background: var(--cream);
+  transition: background 0.35s;
+  cursor: pointer;
+}
+.pillar:last-child { border-right: none; }
+.pillar:hover, .pillar.active { background: var(--cream-2); }
+.pillar.active::before {
+  content: '';
+  position: absolute;
+  top: -1px; left: 0; right: 0;
+  height: 2px;
+  background: var(--gold);
+}
+.pillar-num {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  color: var(--gold);
+  margin-bottom: 24px;
+}
+.pillar-icon {
+  width: 38px; height: 38px;
+  margin-bottom: 24px;
+  color: var(--ink);
+  stroke-width: 1.3;
+}
+.pillar.active .pillar-icon { color: var(--gold); }
+.pillar h3 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin-bottom: 12px;
+}
+body.zh .pillar h3 { font-family: 'Noto Serif SC', var(--serif); }
+.pillar p {
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+  flex-grow: 1;
+}
+body.zh .pillar p { font-family: 'Noto Sans SC', var(--sans); }
+.pillar-tag {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-top: 20px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+body.zh .pillar-tag { font-family: 'Noto Sans SC', var(--sans); letter-spacing: 0.1em; }
+
+@media (max-width: 1024px) {
+  .pillars { grid-template-columns: 1fr 1fr; }
+  .pillar { border-bottom: 1px solid var(--line); }
+  .pillar:nth-child(even) { border-right: none; }
+}
+@media (max-width: 600px) {
+  .pillars { grid-template-columns: 1fr; }
+  .pillar { border-right: none; }
+}
+
+/* ENGINE */
+.engine-band { background: var(--cream-2); border-top: 1px solid var(--line); }
+.engine-grid {
+  display: grid;
+  grid-template-columns: 320px 1fr 320px;
+  background: var(--cream);
+  border: 1px solid var(--line-strong);
+  margin-top: 64px;
+  min-height: 540px;
+}
+.engine-side {
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.engine-side.left { border-right: 1px solid var(--line); background: var(--cream-3); }
+.engine-side.right { border-left: 1px solid var(--line); background: var(--cream-3); }
+
+.engine-side h4 {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+body.zh .engine-side h4 { font-family: 'Noto Sans SC', var(--sans); letter-spacing: 0.14em; }
+.engine-side h5 {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 1.2;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+  margin-top: -8px;
+  margin-bottom: 8px;
+}
+body.zh .engine-side h5 { font-family: 'Noto Serif SC', var(--serif); font-style: normal; font-weight: 600; }
+
+.source-item { padding: 14px 0; border-bottom: 1px solid var(--line); }
+.source-item:last-child { border-bottom: none; }
+.source-name {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.3;
+  color: var(--ink);
+  margin-bottom: 5px;
+  letter-spacing: -0.005em;
+}
+body.zh .source-name { font-family: 'Noto Serif SC', var(--serif); }
+.source-meta {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--grey-2);
+}
+body.zh .source-meta {
+  font-family: 'Noto Sans SC', var(--sans);
+  letter-spacing: 0.08em;
+  text-transform: none;
+  font-size: 12px;
+}
+
+.engine-core {
+  padding: 50px 40px;
+  background: var(--cream);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.engine-core::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(184, 154, 82, 0.10), transparent 65%);
+  pointer-events: none;
+}
+
+.engine-pulse {
+  position: relative;
+  width: 220px; height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+.pulse-ring {
+  position: absolute;
+  inset: 0;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  animation: pulse 3.6s ease-out infinite;
+}
+.pulse-ring:nth-child(2) { animation-delay: 1.2s; }
+.pulse-ring:nth-child(3) { animation-delay: 2.4s; }
+@keyframes pulse {
+  0% { transform: scale(0.5); opacity: 0.8; }
+  100% { transform: scale(1.7); opacity: 0; }
+}
+.pulse-core {
+  position: relative;
+  z-index: 2;
+  width: 140px; height: 140px;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--cream), var(--cream-3));
+  border: 1px solid var(--gold);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 21px;
+  color: var(--ink);
+  text-align: center;
+  line-height: 1.05;
+  box-shadow: 0 0 50px rgba(184, 154, 82, 0.20);
+  letter-spacing: -0.01em;
+}
+body.zh .pulse-core { font-family: 'Noto Serif SC', var(--serif); font-style: normal; font-weight: 600; font-size: 18px; }
+
+.engine-core h3 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 26px;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  text-align: center;
+  margin-bottom: 12px;
+  position: relative;
+  z-index: 2;
+  max-width: 440px;
+}
+body.zh .engine-core h3 { font-family: 'Noto Serif SC', var(--serif); }
+.engine-core p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  text-align: center;
+  max-width: 400px;
+  position: relative;
+  z-index: 2;
+}
+body.zh .engine-core p { font-family: 'Noto Sans SC', var(--sans); }
+
+@media (max-width: 1100px) {
+  .engine-grid { grid-template-columns: 1fr; }
+  .engine-side.left { border-right: none; border-bottom: 1px solid var(--line); }
+  .engine-side.right { border-left: none; border-top: 1px solid var(--line); }
+}
+
+/* GOVERNANCE PRINCIPLES */
+.principles-band { background: var(--cream); border-top: 1px solid var(--line); }
+.principles-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  margin-top: 64px;
+}
+.principle {
+  padding: 32px 28px;
+  background: var(--cream-2);
+  border: 1px solid var(--line);
+  position: relative;
+}
+.principle-num {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 32px;
+  color: var(--gold);
+  margin-bottom: 18px;
+  line-height: 1;
+}
+.principle h3 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin-bottom: 14px;
+}
+body.zh .principle h3 { font-family: 'Noto Serif SC', var(--serif); }
+.principle p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+body.zh .principle p { font-family: 'Noto Sans SC', var(--sans); }
+
+@media (max-width: 1024px) {
+  .principles-grid { grid-template-columns: 1fr; gap: 20px; }
+}
+
+/* PATHWAYS */
+.pathways-band { background: var(--cream-2); border-top: 1px solid var(--line); }
+.pathways-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  background: var(--line-strong);
+  border: 1px solid var(--line-strong);
+  margin-top: 64px;
+}
+.pathway {
+  background: var(--cream);
+  padding: 50px 42px;
+  position: relative;
+  transition: background 0.35s;
+}
+.pathway:hover { background: var(--cream-3); }
+.pathway::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: var(--gold);
+  opacity: 0.6;
+}
+.pathway-flag {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold-deep);
+  margin-bottom: 24px;
+  padding: 7px 14px;
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+  background: rgba(184, 154, 82, 0.08);
+}
+body.zh .pathway-flag { font-family: 'Noto Sans SC', var(--sans); letter-spacing: 0.14em; }
+.pathway-flag::before {
+  content: '';
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--gold);
+  animation: blink 2.2s ease-in-out infinite;
+}
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+
+.pathway h3 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(28px, 2.6vw, 38px);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin-bottom: 16px;
+}
+body.zh .pathway h3 { font-family: 'Noto Serif SC', var(--serif); }
+.pathway h3 em { font-style: italic; color: var(--gold); font-weight: 500; }
+body.zh .pathway h3 em { font-style: normal; color: var(--gold); }
+
+.pathway-sub {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  margin-bottom: 32px;
+  max-width: 520px;
+}
+body.zh .pathway-sub { font-family: 'Noto Sans SC', var(--sans); }
+
+.use-cases { display: flex; flex-direction: column; }
+.use-case {
+  padding: 20px 0;
+  border-top: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: 32px 1fr auto;
+  gap: 16px;
+  align-items: start;
+}
+.use-case:last-child { border-bottom: 1px solid var(--line); }
+.use-case-num {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  color: var(--grey-2);
+  padding-top: 4px;
+}
+.use-case-content h4 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 17px;
+  line-height: 1.3;
+  color: var(--ink);
+  margin-bottom: 5px;
+  letter-spacing: -0.005em;
+}
+body.zh .use-case-content h4 { font-family: 'Noto Serif SC', var(--serif); }
+.use-case-content p { font-size: 13px; line-height: 1.55; color: var(--ink-soft); }
+body.zh .use-case-content p { font-family: 'Noto Sans SC', var(--sans); }
+.use-case-tag {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 9px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold-deep);
+  padding-top: 5px;
+}
+body.zh .use-case-tag { font-family: 'Noto Sans SC', var(--sans); letter-spacing: 0.1em; }
+
+@media (max-width: 1024px) { .pathways-grid { grid-template-columns: 1fr; } }
+
+/* VISION ARC (replaces commercial roadmap) */
+.vision-band { background: var(--cream); border-top: 1px solid var(--line); }
+.vision-arc {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: 64px;
+  border-top: 1px solid var(--line-strong);
+  border-bottom: 1px solid var(--line-strong);
+}
+.chapter {
+  padding: 36px 26px 34px;
+  border-right: 1px solid var(--line);
+  background: var(--cream);
+}
+.chapter:last-child { border-right: none; }
+.chapter-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold-deep);
+  margin-bottom: 24px;
+}
+.chapter-tag .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
+.chapter h3 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  margin-bottom: 12px;
+}
+body.zh .chapter h3 { font-family: 'Noto Serif SC', var(--serif); }
+.chapter-meta {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  color: var(--grey-2);
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+body.zh .chapter-meta { font-family: 'Noto Sans SC', var(--sans); letter-spacing: 0.08em; text-transform: none; font-size: 12px; }
+.chapter p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+body.zh .chapter p { font-family: 'Noto Sans SC', var(--sans); }
+
+@media (max-width: 1024px) {
+  .vision-arc { grid-template-columns: 1fr 1fr; }
+  .chapter { border-bottom: 1px solid var(--line); }
+  .chapter:nth-child(even) { border-right: none; }
+}
+@media (max-width: 600px) {
+  .vision-arc { grid-template-columns: 1fr; }
+  .chapter { border-right: none; }
+}
+
+/* TESTIMONIAL / VOICE */
+.voice-band { background: var(--cream-2); border-top: 1px solid var(--line); padding: 120px 6vw; }
+.voice-quote {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(26px, 3vw, 40px);
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+}
+body.zh .voice-quote { font-family: 'Noto Serif SC', var(--serif); font-style: normal; font-weight: 500; }
+.voice-quote em { color: var(--gold); font-style: italic; font-weight: 500; }
+body.zh .voice-quote em { font-style: normal; color: var(--gold); }
+
+.voice-attrib {
+  margin-top: 36px;
+  text-align: center;
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--grey);
+}
+body.zh .voice-attrib { font-family: 'Noto Sans SC', var(--sans); letter-spacing: 0.14em; }
+.voice-rule {
+  width: 60px;
+  height: 1px;
+  background: var(--gold);
+  margin: 36px auto 0;
+}
+
+/* CONTACT */
+.contact-band {
+  background: var(--ink);
+  color: var(--cream);
+  padding: 120px 6vw;
+  border-top: 1px solid var(--line);
+}
+.contact-band .eyebrow .num { color: rgba(250, 246, 238, 0.6); }
+.contact-band .eyebrow .num .acc { color: var(--gold-soft); }
+.contact-band .eyebrow .rule { background: var(--gold-soft); }
+.contact-band h2 { color: var(--cream); margin-bottom: 28px; }
+.contact-band h2 em { color: var(--gold-soft); }
+.contact-band .lede { color: rgba(250, 246, 238, 0.72); margin-bottom: 56px; }
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.contact-info-item h4 {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold-soft);
+  margin-bottom: 10px;
+}
+body.zh .contact-info-item h4 { font-family: 'Noto Sans SC', var(--sans); letter-spacing: 0.14em; }
+.contact-info-item p {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.5;
+  color: var(--cream);
+  letter-spacing: -0.005em;
+}
+body.zh .contact-info-item p { font-family: 'Noto Serif SC', var(--serif); }
+.contact-info-item p a {
+  color: var(--cream);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(250, 246, 238, 0.3);
+  transition: border-color 0.25s;
+}
+.contact-info-item p a:hover { border-color: var(--gold-soft); }
+
+.contact-form {
+  background: rgba(250, 246, 238, 0.05);
+  border: 1px solid rgba(250, 246, 238, 0.15);
+  padding: 36px;
+}
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+.form-field { display: flex; flex-direction: column; gap: 8px; }
+.form-field.full { grid-column: 1 / -1; }
+.form-field label {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold-soft);
+}
+body.zh .form-field label { font-family: 'Noto Sans SC', var(--sans); letter-spacing: 0.1em; }
+.form-field input,
+.form-field textarea,
+.form-field select {
+  background: rgba(250, 246, 238, 0.06);
+  border: 1px solid rgba(250, 246, 238, 0.18);
+  padding: 12px 14px;
+  font-family: var(--sans);
+  font-size: 14px;
+  color: var(--cream);
+  transition: border-color 0.25s, background 0.25s;
+  font-weight: 400;
+}
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+  color: rgba(250, 246, 238, 0.4);
+}
+.form-field input:focus,
+.form-field textarea:focus,
+.form-field select:focus {
+  outline: none;
+  border-color: var(--gold-soft);
+  background: rgba(250, 246, 238, 0.1);
+}
+.form-field textarea {
+  resize: vertical;
+  min-height: 120px;
+  font-family: var(--sans);
+}
+.form-field select option { background: var(--ink); color: var(--cream); }
+.contact-form button {
+  width: 100%;
+  margin-top: 8px;
+  padding: 18px 24px;
+  background: var(--gold-soft);
+  border: none;
+  color: var(--ink);
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  transition: background 0.25s, transform 0.25s;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.contact-form button:hover { background: white; transform: translateY(-1px); }
+.contact-form button .arrow { width: 16px; height: 16px; }
+
+.form-status {
+  margin-top: 16px;
+  padding: 12px 16px;
+  border-radius: 4px;
+  font-family: var(--sans);
+  font-size: 13px;
+  display: none;
+}
+.form-status.success {
+  display: block;
+  background: rgba(184, 154, 82, 0.2);
+  border: 1px solid var(--gold-soft);
+  color: var(--gold-soft);
+}
+.form-status.error {
+  display: block;
+  background: rgba(200, 90, 70, 0.18);
+  border: 1px solid rgba(220, 130, 110, 0.5);
+  color: rgba(240, 180, 160, 0.95);
+}
+.form-status.error a {
+  color: var(--gold-soft);
+  text-decoration: underline;
+}
+
+@media (max-width: 1024px) {
+  .contact-grid { grid-template-columns: 1fr; gap: 50px; }
+  .form-row { grid-template-columns: 1fr; }
+}
+
+/* FOOTER */
+footer {
+  background: var(--cream);
+  border-top: 1px solid var(--line);
+  padding: 80px 6vw 40px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 60px;
+  margin-bottom: 60px;
+}
+.footer-brand h3 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  margin-bottom: 20px;
+}
+body.zh .footer-brand h3 { font-family: 'Noto Serif SC', var(--serif); }
+.footer-brand h3 em { font-style: italic; color: var(--gold); }
+body.zh .footer-brand h3 em { font-style: normal; color: var(--gold); }
+.footer-brand p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  max-width: 420px;
+}
+body.zh .footer-brand p { font-family: 'Noto Sans SC', var(--sans); }
+.footer-col h4 {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 18px;
+}
+body.zh .footer-col h4 { font-family: 'Noto Sans SC', var(--sans); letter-spacing: 0.14em; }
+.footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.footer-col li a {
+  font-family: var(--sans);
+  font-weight: 400;
+  font-size: 13px;
+  color: var(--ink-soft);
+  text-decoration: none;
+  transition: color 0.25s;
+}
+.footer-col li a:hover { color: var(--gold-deep); }
+body.zh .footer-col li a { font-family: 'Noto Sans SC', var(--sans); }
+
+.footer-base {
+  border-top: 1px solid var(--line);
+  padding-top: 26px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  font-family: var(--sans);
+  font-weight: 400;
+  font-size: 11px;
+  color: var(--grey-2);
+}
+body.zh .footer-base { font-family: 'Noto Sans SC', var(--sans); }
+
+.footer-legal { display: flex; gap: 24px; }
+.footer-legal a {
+  color: var(--grey-2);
+  text-decoration: none;
+  transition: color 0.25s;
+}
+.footer-legal a:hover { color: var(--gold-deep); }
+
+@media (max-width: 1024px) {
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 36px; }
+  .footer-base { flex-direction: column; align-items: flex-start; }
+}
+@media (max-width: 600px) {
+  .footer-grid { grid-template-columns: 1fr; }
+}
+
+/* Language visibility */
+[data-zh] { display: none; }
+body.zh [data-en] { display: none; }
+body.zh [data-zh] { display: initial; }
+
+/* Reveal animation */
+.reveal { opacity: 0; transform: translateY(22px); transition: opacity 1s cubic-bezier(.2,.8,.2,1), transform 1s cubic-bezier(.2,.8,.2,1); }
+.reveal.in { opacity: 1; transform: translateY(0); }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="wordmark">
+    <span class="name" data-en>Meishi Alberta Advanced Diagnostics</span>
+    <span class="name" data-zh>Meishi Alberta Advanced Diagnostics</span>
+    <span class="sub" data-en>HEALTHCARE INTELLIGENCE</span>
+    <span class="sub" data-zh>医疗智能</span>
+  </div>
+  <div class="header-right">
+    <ul class="nav-links">
+      <li><a href="#mission" data-en>Mission</a><a href="#mission" data-zh>使命</a></li>
+      <li><a href="#programs" data-en>Programs</a><a href="#programs" data-zh>业务</a></li>
+      <li><a href="#engine" data-en>Platform</a><a href="#engine" data-zh>平台</a></li>
+      <li><a href="#vision" data-en>Vision</a><a href="#vision" data-zh>愿景</a></li>
+      <li><a href="#contact" data-en>Contact</a><a href="#contact" data-zh>联系</a></li>
+    </ul>
+    <div class="lang-toggle">
+      <button id="btn-en" class="active">EN</button>
+      <button id="btn-zh">中文</button>
+    </div>
+    <a href="#contact" class="btn-cta">
+      <span data-en>Get in Touch</span>
+      <span data-zh>联系我们</span>
+    </a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg-curve">
+    <svg viewBox="0 0 800 800" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="curveGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#B89A52" stop-opacity="0.35"/>
+          <stop offset="100%" stop-color="#B89A52" stop-opacity="0.05"/>
+        </linearGradient>
+      </defs>
+      <g fill="none" stroke="url(#curveGrad)" stroke-width="0.8">
+        <circle cx="400" cy="400" r="380"/>
+        <circle cx="400" cy="400" r="320"/>
+        <circle cx="400" cy="400" r="260"/>
+        <circle cx="400" cy="400" r="200"/>
+        <circle cx="400" cy="400" r="140"/>
+      </g>
+    </svg>
+  </div>
+
+  <h1>
+    <span data-en>Turning Hainan's <em>real-world data</em> into evidence the world can use.</span>
+    <span data-zh>把海南的<em>真实世界数据</em>,转化为世界可用的证据。</span>
+  </h1>
+
+  <p class="dek">
+    <span data-en>One of Asia's largest linked health datasets — at a scale that turns clinical questions into statistically significant answers, and turns intuition into data-driven decisions.</span>
+    <span data-zh>亚洲规模最大的关联健康数据集之一——其体量,足以将临床问题转化为具有统计学意义的答案,将直觉转化为数据驱动的决策。</span>
+  </p>
+</section>
+
+<!-- PARTNERS STRIP -->
+<div class="partners-strip">
+  <div class="partner-block">
+    <span class="role" data-en>Co-Founding Partner</span>
+    <span class="role" data-zh>联合创始合伙人</span>
+    <span class="who" data-en>Passion Venture Capital</span>
+    <span class="who" data-zh>Passion Venture Capital</span>
+    <span class="where" data-en>Singapore · QFLP capital partner</span>
+    <span class="where" data-zh>新加坡 · QFLP 资本合伙人</span>
+  </div>
+  <div class="partner-block">
+    <span class="role" data-en>Co-Founding Partner</span>
+    <span class="role" data-zh>联合创始合伙人</span>
+    <span class="who" data-en>Alberta Centre for Advanced Diagnostics</span>
+    <span class="who" data-zh>Alberta Centre for Advanced Diagnostics</span>
+    <span class="where" data-en>Canada · Clinical & scientific anchor</span>
+    <span class="where" data-zh>加拿大 · 临床与科学锚点</span>
+  </div>
+</div>
+
+<!-- COLLABORATION PARTNERS -->
+<div class="collab-strip">
+  <div class="collab-header">
+    <span class="rule"></span>
+    <span class="role" data-en>Collaboration Partners</span>
+    <span class="role" data-zh>合作伙伴</span>
+    <span class="caption" data-en>Working alongside us across research, regulation, and regional development.</span>
+    <span class="caption" data-zh>携手我们,共同推进科研、监管与区域发展。</span>
+  </div>
+
+  <div class="collab-grid">
+    <div class="collab-item">
+      <span class="num">01</span>
+      <span class="name" data-en>Hainan University</span>
+      <span class="name" data-zh>海南大学</span>
+    </div>
+    <div class="collab-item">
+      <span class="num">02</span>
+      <span class="name" data-en>P4 Precision Medicine Innovation Centre, Beijing</span>
+      <span class="name" data-zh>P4 Precision Medicine Innovation Centre, Beijing</span>
+    </div>
+    <div class="collab-item">
+      <span class="num">03</span>
+      <span class="name" data-en>International Technology Transfer Network, Beijing</span>
+      <span class="name" data-zh>International Technology Transfer Network, Beijing</span>
+    </div>
+    <div class="collab-item">
+      <span class="num">04</span>
+      <span class="name" data-en>Hainan Boao Lecheng International Medical Tourism Hospitals</span>
+      <span class="name" data-zh>Hainan Boao Lecheng International Medical Tourism Hospitals</span>
+    </div>
+    <div class="collab-item">
+      <span class="num">05</span>
+      <span class="name" data-en>Haikou International Investment Promotion Bureau</span>
+      <span class="name" data-zh>Haikou International Investment Promotion Bureau</span>
+    </div>
+  </div>
+</div>
+
+<!-- MISSION -->
+<section class="mission-band" id="mission">
+  <div class="eyebrow">
+    <span class="rule"></span>
+    <span class="num"><span class="acc">01</span><span data-en>Our Mission</span><span data-zh>我们的使命</span></span>
+  </div>
+  <h2>
+    <span data-en>Making healthcare more <em>effective</em> and <em>affordable</em>.</span>
+    <span data-zh>让医疗更<em>有效</em>,更<em>可及</em>。</span>
+  </h2>
+
+  <p class="mission-quote">
+    <span data-en>We believe the next leap in healthcare won't come from another algorithm — it will come from <em>evidence built on data large enough to be true</em>, governed responsibly, and applied where decisions actually get made.</span>
+    <span data-zh>我们坚信,医疗的下一次飞跃不会来自又一个算法——而是来自<em>建立在足够规模数据之上、足以为真的证据</em>:被负责任地治理,并应用于真实决策发生之处。</span>
+  </p>
+  <p class="mission-byline">
+    <span data-en>— Meishi Alberta Advanced Diagnostics</span>
+    <span data-zh>— Meishi Alberta Advanced Diagnostics</span>
+  </p>
+</section>
+
+<!-- OPPORTUNITY -->
+<section class="opp-band">
+  <div class="eyebrow">
+    <span class="rule"></span>
+    <span class="num"><span class="acc">02</span><span data-en>The Scale Problem</span><span data-zh>规模即问题</span></span>
+  </div>
+  <h2>
+    <span data-en>Most studies aren't underpowered by chance.<br/>They're underpowered by <em>scale</em>.</span>
+    <span data-zh>多数研究并非偶然欠缺统计效力——<br/>而是受限于<em>样本规模</em>。</span>
+  </h2>
+
+  <div class="opp-grid">
+    <div>
+      <p class="opp-text">
+        <span data-en>The next generation of clinical decisions depends on one thing above all else: enough data to detect real signals with confidence. Small cohorts produce wide confidence intervals, missed effects, and decisions that look rigorous but rest on assumption. Meishi Alberta operates on linked datasets at population scale — where rare events become observable, subgroups become analysable, and conclusions become statistically defensible.</span>
+        <span data-zh>新一代临床决策,首要依赖的不是别的——而是足够规模的数据,以可信地识别真实信号。小样本带来过宽的置信区间、被错失的效应,以及看似严谨实则建立在假设之上的判断。Meishi Alberta Advanced Diagnostics 在人群级关联数据集上运作——让罕见事件可观察,亚组可分析,结论在统计学上站得住脚。</span>
+      </p>
+    </div>
+
+    <div class="stat-grid">
+      <div class="stat">
+        <div class="stat-value">10M<sup>+</sup></div>
+        <div class="stat-label" data-en>Linked Patient Records</div>
+        <div class="stat-label" data-zh>关联患者记录</div>
+        <div class="stat-desc" data-en>A unified provincial dataset linking claims, hospital outcomes, and longitudinal care — sample sizes that detect effects most cohorts cannot see.</div>
+        <div class="stat-desc" data-zh>统一的省级数据集,关联医保理赔、医院结局与纵向诊疗——以多数队列无法企及的样本量,识别更细微的效应。</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value">95<sup>%</sup></div>
+        <div class="stat-label" data-en>Statistical Power Threshold</div>
+        <div class="stat-label" data-zh>统计效力阈值</div>
+        <div class="stat-desc" data-en>Population-scale data routinely supports studies powered well above the 80% conventional minimum — narrower confidence intervals, sharper conclusions.</div>
+        <div class="stat-desc" data-zh>人群级数据通常可支持效力远高于80%常规下限的研究——置信区间更窄,结论更明确。</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value">100<sup>%</sup></div>
+        <div class="stat-label" data-en>Unified Province-Wide System</div>
+        <div class="stat-label" data-zh>统一的省级体系</div>
+        <div class="stat-desc" data-en>One payer, one record system, one governance regime across the province — eliminating the fragmentation that compromises most national health datasets.</div>
+        <div class="stat-desc" data-zh>全省统一支付方、统一记录体系、统一治理框架——根除了多数全国性健康数据集所固有的碎片化问题。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMS -->
+<section class="programs-band" id="programs">
+  <div class="eyebrow">
+    <span class="rule"></span>
+    <span class="num"><span class="acc">03</span><span data-en>What We Do</span><span data-zh>我们的业务</span></span>
+  </div>
+  <h2>
+    <span data-en>Five service lines.<br/>One <em>data foundation</em>.</span>
+    <span data-zh>五条服务线,<br/>一个<em>数据底座</em>。</span>
+  </h2>
+  <p class="lede">
+    <span data-en>Every offering sits atop the same population-scale data foundation — engineered so studies are statistically powered, conclusions are defensible, and decisions rest on data rather than assumption.</span>
+    <span data-zh>所有服务共享同一人群级数据底座——确保研究具备统计效力、结论经得起检验、决策建立在数据之上,而非假设之上。</span>
+  </p>
+
+  <div class="pillars">
+    <div class="pillar active">
+      <div class="pillar-num">S · 01</div>
+      <svg class="pillar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+        <path d="M3 3v18h18"/>
+        <path d="M7 14l4-4 4 4 5-6"/>
+        <circle cx="7" cy="14" r="1.2" fill="currentColor"/>
+        <circle cx="11" cy="10" r="1.2" fill="currentColor"/>
+        <circle cx="15" cy="14" r="1.2" fill="currentColor"/>
+        <circle cx="20" cy="8" r="1.2" fill="currentColor"/>
+      </svg>
+      <h3><span data-en>Real-World Evidence</span><span data-zh>真实世界证据</span></h3>
+      <p>
+        <span data-en>Regulatory-grade RWE generated from linked claims, hospital outcomes, and longitudinal patient pathways across Hainan.</span>
+        <span data-zh>基于海南医保理赔、医院结局与纵向患者路径的关联,生成监管级真实世界证据。</span>
+      </p>
+      <div class="pillar-tag"><span data-en>Regulatory-Grade</span><span data-zh>监管级</span></div>
+    </div>
+
+    <div class="pillar">
+      <div class="pillar-num">S · 02</div>
+      <svg class="pillar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+        <path d="M4 18V8M12 18V4M20 18v-6"/>
+        <path d="M2 21h20"/>
+      </svg>
+      <h3><span data-en>Comparative Effectiveness</span><span data-zh>比较效果研究</span></h3>
+      <p>
+        <span data-en>Head-to-head outcomes research on therapies, devices, and care pathways — using one of the largest linked health datasets in Asia.</span>
+        <span data-zh>基于亚洲规模最大的关联健康数据集之一,开展疗法、器械与诊疗路径的对照结局研究。</span>
+      </p>
+      <div class="pillar-tag"><span data-en>Outcomes Research</span><span data-zh>结局研究</span></div>
+    </div>
+
+    <div class="pillar">
+      <div class="pillar-num">S · 03</div>
+      <svg class="pillar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+        <circle cx="9" cy="9" r="4"/>
+        <circle cx="17" cy="14" r="3"/>
+        <circle cx="7" cy="17" r="2.5"/>
+        <path d="M11.5 11l3 1.5M10 13l-1.5 2"/>
+      </svg>
+      <h3><span data-en>Population Health Analytics</span><span data-zh>人群健康分析</span></h3>
+      <p>
+        <span data-en>Aggregate, de-identified analytics on disease prevalence, risk stratification, and care utilisation across a 10M+ insured population.</span>
+        <span data-zh>面向千万级参保人群,聚合、去标识化的疾病流行、风险分层与诊疗利用分析。</span>
+      </p>
+      <div class="pillar-tag"><span data-en>Population-Scale</span><span data-zh>人群规模</span></div>
+    </div>
+
+    <div class="pillar">
+      <div class="pillar-num">S · 04</div>
+      <svg class="pillar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+        <rect x="4" y="4" width="16" height="16" rx="1"/>
+        <path d="M4 9h16M9 4v16"/>
+        <circle cx="14" cy="14" r="2" fill="currentColor"/>
+      </svg>
+      <h3><span data-en>Clinical Study Design</span><span data-zh>临床研究设计</span></h3>
+      <p>
+        <span data-en>Data-driven protocol design, feasibility analysis, and cohort identification for prospective, retrospective, and hybrid studies.</span>
+        <span data-zh>数据驱动的方案设计、可行性分析与队列识别,服务前瞻性、回顾性与混合型研究。</span>
+      </p>
+      <div class="pillar-tag"><span data-en>Cohort Building</span><span data-zh>队列构建</span></div>
+    </div>
+
+    <div class="pillar">
+      <div class="pillar-num">S · 05</div>
+      <svg class="pillar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+        <path d="M12 3v18M3 12h18"/>
+        <path d="M5 5l14 14M19 5L5 19"/>
+        <circle cx="12" cy="12" r="3" fill="none"/>
+      </svg>
+      <h3><span data-en>Health Economics & Outcomes</span><span data-zh>药物经济学与结局研究</span></h3>
+      <p>
+        <span data-en>HEOR studies linking clinical outcomes to cost data — informing reimbursement strategy, value demonstration, and payer dialogue.</span>
+        <span data-zh>药物经济学与结局研究(HEOR),将临床结局与成本数据关联——支持报销策略、价值论证与支付方沟通。</span>
+      </p>
+      <div class="pillar-tag"><span data-en>HEOR</span><span data-zh>HEOR</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ENGINE -->
+<section class="engine-band" id="engine">
+  <div class="eyebrow">
+    <span class="rule"></span>
+    <span class="num"><span class="acc">04</span><span data-en>The Platform</span><span data-zh>平台</span></span>
+  </div>
+  <h2>
+    <span data-en>A regulated data <em>commons</em>,<br/>governed inside Hainan.</span>
+    <span data-zh>一个受监管的数据<em>公地</em>,<br/>治理边界设于海南。</span>
+  </h2>
+  <p class="lede">
+    <span data-en>All data remains within Hainan's secure infrastructure. Analytics run inside the perimeter. Only de-identified, aggregate evidence and study outputs leave it — under NMPA-aligned governance throughout.</span>
+    <span data-zh>所有数据驻留海南境内安全基础设施。分析在域内运行,仅有去标识化的聚合证据与研究产出可跨出——全程符合NMPA治理框架。</span>
+  </p>
+
+  <div class="engine-grid">
+    <div class="engine-side left">
+      <h4><span data-en>Trusted Sources</span><span data-zh>可信数据源</span></h4>
+      <h5><span data-en>Inputs into the perimeter</span><span data-zh>跨入安全域的输入</span></h5>
+
+      <div class="source-item">
+        <div class="source-name"><span data-en>Hainan Provincial Health Insurance</span><span data-zh>海南省医疗保障数据</span></div>
+        <div class="source-meta"><span data-en>Population-level coverage</span><span data-zh>人群级覆盖</span></div>
+      </div>
+      <div class="source-item">
+        <div class="source-name"><span data-en>Lecheng Pilot Zone Hospitals</span><span data-zh>乐城试验区医院</span></div>
+        <div class="source-meta"><span data-en>Clinical outcomes & imaging</span><span data-zh>临床结局与影像</span></div>
+      </div>
+      <div class="source-item">
+        <div class="source-name"><span data-en>Drug & Device Real-World Data</span><span data-zh>药品器械真实世界数据</span></div>
+        <div class="source-meta"><span data-en>Early-access innovations</span><span data-zh>先行先试创新疗法</span></div>
+      </div>
+      <div class="source-item">
+        <div class="source-name"><span data-en>Reference Laboratories</span><span data-zh>中心实验室</span></div>
+        <div class="source-meta"><span data-en>Diagnostic & multiomic</span><span data-zh>诊断与多组学</span></div>
+      </div>
+    </div>
+
+    <div class="engine-core">
+      <div class="engine-pulse">
+        <div class="pulse-ring"></div>
+        <div class="pulse-ring"></div>
+        <div class="pulse-ring"></div>
+        <div class="pulse-core">
+          <span data-en>MAAD<br/>Platform</span>
+          <span data-zh>MAAD<br/>平台</span>
+        </div>
+      </div>
+      <h3>
+        <span data-en>Scale. Linkage. Statistical confidence.</span>
+        <span data-zh>规模 · 关联 · 统计可信</span>
+      </h3>
+      <p>
+        <span data-en>Population-scale linkage across claims, hospital, and laboratory records — producing the sample sizes and longitudinal depth that statistically rigorous research requires.</span>
+        <span data-zh>跨医保、医院与检验记录的人群级关联——提供严谨统计研究所需的样本规模与纵向深度。</span>
+      </p>
+    </div>
+
+    <div class="engine-side right">
+      <h4><span data-en>What Crosses the Border</span><span data-zh>仅这些可跨境</span></h4>
+      <h5><span data-en>Evidence — not raw data</span><span data-zh>证据 — 而非原始数据</span></h5>
+
+      <div class="source-item">
+        <div class="source-name"><span data-en>Study Reports & Datasets</span><span data-zh>研究报告与数据集</span></div>
+        <div class="source-meta"><span data-en>De-identified · Aggregate</span><span data-zh>去标识化 · 聚合</span></div>
+      </div>
+      <div class="source-item">
+        <div class="source-name"><span data-en>Real-World Evidence Reports</span><span data-zh>真实世界证据报告</span></div>
+        <div class="source-meta"><span data-en>Regulatory-grade</span><span data-zh>监管级</span></div>
+      </div>
+      <div class="source-item">
+        <div class="source-name"><span data-en>Comparative Effectiveness Studies</span><span data-zh>比较效果研究</span></div>
+        <div class="source-meta"><span data-en>Outcomes evidence</span><span data-zh>结局证据</span></div>
+      </div>
+      <div class="source-item">
+        <div class="source-name"><span data-en>Population Health Insights</span><span data-zh>人群健康洞察</span></div>
+        <div class="source-meta"><span data-en>Aggregate · de-identified</span><span data-zh>聚合 · 去标识化</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GOVERNANCE PRINCIPLES -->
+<section class="principles-band">
+  <div class="eyebrow">
+    <span class="rule"></span>
+    <span class="num"><span class="acc">05</span><span data-en>How We Operate</span><span data-zh>运营准则</span></span>
+  </div>
+  <h2>
+    <span data-en>Three commitments<br/>that shape <em>every</em> action.</span>
+    <span data-zh>三项承诺,<br/>贯穿<em>每一项</em>行动。</span>
+  </h2>
+
+  <div class="principles-grid">
+    <div class="principle">
+      <div class="principle-num">01</div>
+      <h3><span data-en>Data sovereignty</span><span data-zh>数据主权</span></h3>
+      <p>
+        <span data-en>Hainan's data stays in Hainan. We don't move raw health records across borders — only validated evidence and models, governed at every step.</span>
+        <span data-zh>海南的数据,留在海南。我们绝不跨境传输原始健康记录——仅传输已验证的证据与模型,且每一步均受治理约束。</span>
+      </p>
+    </div>
+    <div class="principle">
+      <div class="principle-num">02</div>
+      <h3><span data-en>Analytic rigour</span><span data-zh>分析严谨</span></h3>
+      <p>
+        <span data-en>Every study is methodologically transparent — pre-specified design, peer-reviewable analytic plans, and reproducible results. Evidence is only useful if it withstands scrutiny.</span>
+        <span data-zh>每一项研究都做到方法学透明——预设计方案、可同行评审的分析计划与可复现的结果。证据唯有经得起检验,方有价值。</span>
+      </p>
+    </div>
+    <div class="principle">
+      <div class="principle-num">03</div>
+      <h3><span data-en>Regulatory alignment</span><span data-zh>合规先行</span></h3>
+      <p>
+        <span data-en>We work in coordination with the NMPA and corresponding international regulators. Trust is earned through compliance, not assumed.</span>
+        <span data-zh>我们与中国国家药监局(NMPA)及相应国际监管机构协同推进工作。信任由合规赢得,而非假定。</span>
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- PATHWAYS -->
+<section class="pathways-band">
+  <div class="eyebrow">
+    <span class="rule"></span>
+    <span class="num"><span class="acc">06</span><span data-en>Who We Serve</span><span data-zh>服务对象</span></span>
+  </div>
+  <h2>
+    <span data-en>Two markets.<br/>One <em>foundation of trust</em>.</span>
+    <span data-zh>两个市场,<br/>一个<em>信任底座</em>。</span>
+  </h2>
+  <p class="lede">
+    <span data-en>The same data foundation serves two communities — partners working inside China who need rigorous evidence on Hainan's population, and global partners seeking world-class real-world evidence to support their work elsewhere.</span>
+    <span data-zh>同一数据底座,服务两个群体——在中国境内运营、需要严谨海南人群证据的合作伙伴,以及在全球各地需要世界级真实世界证据的合作伙伴。</span>
+  </p>
+
+  <div class="pathways-grid">
+    <div class="pathway">
+      <div class="pathway-flag">
+        <span data-en>For partners in China</span>
+        <span data-zh>面向中国境内合作伙伴</span>
+      </div>
+      <h3>
+        <span data-en>Analytics & studies <em>inside</em> China.</span>
+        <span data-zh>在中国境内开展<em>分析与研究</em>。</span>
+      </h3>
+      <p class="pathway-sub">
+        <span data-en>Working from Hainan Free Trade Port with Lecheng pilot zone, provincial health insurance, and reference laboratories — generating evidence and analytics for partners operating across the Chinese healthcare system.</span>
+        <span data-zh>立足海南自贸港,携手乐城试验区、省级医疗保障与中心实验室——为在中国医疗体系中运营的合作伙伴生成证据与分析。</span>
+      </p>
+
+      <div class="use-cases">
+        <div class="use-case">
+          <span class="use-case-num">A.1</span>
+          <div class="use-case-content">
+            <h4><span data-en>Hainan RWD Studies</span><span data-zh>海南RWD研究</span></h4>
+            <p><span data-en>Custom RWE studies on linked claims, hospital, and laboratory data — designed to answer specific clinical and policy questions.</span><span data-zh>基于关联医保、医院与检验数据的定制化真实世界证据研究——精准回答特定临床与政策问题。</span></p>
+          </div>
+          <span class="use-case-tag"><span data-en>RWE</span><span data-zh>真实世界证据</span></span>
+        </div>
+        <div class="use-case">
+          <span class="use-case-num">A.2</span>
+          <div class="use-case-content">
+            <h4><span data-en>Population Health Analytics</span><span data-zh>人群健康分析</span></h4>
+            <p><span data-en>De-identified analytics on disease burden, utilisation patterns, and outcomes across Hainan's insured population.</span><span data-zh>面向海南参保人群,关于疾病负担、利用模式与结局的去标识化分析。</span></p>
+          </div>
+          <span class="use-case-tag"><span data-en>Population</span><span data-zh>人群</span></span>
+        </div>
+        <div class="use-case">
+          <span class="use-case-num">A.3</span>
+          <div class="use-case-content">
+            <h4><span data-en>NMPA-Aligned RWE Submissions</span><span data-zh>NMPA合规RWE申报</span></h4>
+            <p><span data-en>Real-world evidence packages designed to support drug, device, and diagnostic submissions to Chinese regulators.</span><span data-zh>面向中国监管药品、器械与诊断申报设计的真实世界证据包。</span></p>
+          </div>
+          <span class="use-case-tag"><span data-en>Regulatory</span><span data-zh>监管</span></span>
+        </div>
+        <div class="use-case">
+          <span class="use-case-num">A.4</span>
+          <div class="use-case-content">
+            <h4><span data-en>Laboratory Research Partnerships</span><span data-zh>实验室研究合作</span></h4>
+            <p><span data-en>Joint analytic programmes with leading Chinese reference laboratories on diagnostic performance and clinical utility.</span><span data-zh>与中国领先中心实验室共同开展诊断性能与临床效用的分析项目。</span></p>
+          </div>
+          <span class="use-case-tag"><span data-en>Dx Labs</span><span data-zh>检验</span></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="pathway">
+      <div class="pathway-flag">
+        <span data-en>For global partners</span>
+        <span data-zh>面向全球合作伙伴</span>
+      </div>
+      <h3>
+        <span data-en>Delivering <em>world-class evidence</em> across borders.</span>
+        <span data-zh>跨境交付<em>世界级证据</em>。</span>
+      </h3>
+      <p class="pathway-sub">
+        <span data-en>Data stays inside Hainan; what crosses the border is de-identified evidence, study reports, and aggregate analytics. Singapore acts as the trust intermediary for international collaboration.</span>
+        <span data-zh>数据驻留海南,跨境流转的仅是去标识化证据、研究报告与聚合分析。新加坡担任国际合作的信任中介。</span>
+      </p>
+
+      <div class="use-cases">
+        <div class="use-case">
+          <span class="use-case-num">B.1</span>
+          <div class="use-case-content">
+            <h4><span data-en>Real-World Evidence Studies</span><span data-zh>真实世界证据研究</span></h4>
+            <p><span data-en>Comparative effectiveness and safety studies for global regulatory submissions and clinical understanding.</span><span data-zh>面向全球监管申报与临床洞察的比较效果与安全性研究。</span></p>
+          </div>
+          <span class="use-case-tag"><span data-en>Pharma</span><span data-zh>药企</span></span>
+        </div>
+        <div class="use-case">
+          <span class="use-case-num">B.2</span>
+          <div class="use-case-content">
+            <h4><span data-en>Clinical Research Support</span><span data-zh>临床研究支持</span></h4>
+            <p><span data-en>Real-world cohorts for rare disease and oncology research, reducing patient burden in trials.</span><span data-zh>面向罕见病与肿瘤研究的真实世界队列,降低试验中的受试者负担。</span></p>
+          </div>
+          <span class="use-case-tag"><span data-en>Biotech</span><span data-zh>生物科技</span></span>
+        </div>
+        <div class="use-case">
+          <span class="use-case-num">B.3</span>
+          <div class="use-case-content">
+            <h4><span data-en>Methodology Co-Development</span><span data-zh>方法学共建</span></h4>
+            <p><span data-en>Analytic methodology and study design developed jointly with Alberta partners — bringing North American methodological rigour to Hainan-scale data.</span><span data-zh>与 Alberta Centre for Advanced Diagnostics 合作伙伴共同开发分析方法学与研究设计——将北美方法学的严谨,引入海南规模的数据。</span></p>
+          </div>
+          <span class="use-case-tag"><span data-en>Methodology</span><span data-zh>方法学</span></span>
+        </div>
+        <div class="use-case">
+          <span class="use-case-num">B.4</span>
+          <div class="use-case-content">
+            <h4><span data-en>Population Health Insights</span><span data-zh>人群健康洞察</span></h4>
+            <p><span data-en>Aggregate, de-identified analytics for global health system planning and underwriting.</span><span data-zh>聚合、去标识化的分析洞察,服务全球卫生体系规划与承保决策。</span></p>
+          </div>
+          <span class="use-case-tag"><span data-en>Insights</span><span data-zh>洞察</span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VISION ARC -->
+<section class="vision-band" id="vision">
+  <div class="eyebrow">
+    <span class="rule"></span>
+    <span class="num"><span class="acc">07</span><span data-en>Our Vision</span><span data-zh>我们的愿景</span></span>
+  </div>
+  <h2>
+    <span data-en>From Hainan,<br/>to <em>everywhere</em>.</span>
+    <span data-zh>从海南出发,<br/>抵达<em>世界</em>。</span>
+  </h2>
+
+  <div class="vision-arc">
+    <div class="chapter">
+      <div class="chapter-tag"><span class="dot"></span><span>Chapter 01</span></div>
+      <h3><span data-en>Foundation</span><span data-zh>奠基</span></h3>
+      <div class="chapter-meta">
+        <span data-en>Anchored in Hainan</span>
+        <span data-zh>扎根海南</span>
+      </div>
+      <p>
+        <span data-en>Establishing the regulated data foundation, building clinical and regulatory partnerships, and onboarding our first cohort of innovators.</span>
+        <span data-zh>奠定受监管的数据底座,构建临床与监管合作伙伴关系,迎接首批创新者入驻。</span>
+      </p>
+    </div>
+    <div class="chapter">
+      <div class="chapter-tag"><span class="dot"></span><span>Chapter 02</span></div>
+      <h3><span data-en>First Studies</span><span data-zh>首批研究</span></h3>
+      <div class="chapter-meta">
+        <span data-en>Lecheng Pilot Zone</span>
+        <span data-zh>乐城试验区</span>
+      </div>
+      <p>
+        <span data-en>Delivering our first real-world evidence studies and analytic engagements alongside leading hospitals and research institutions in Hainan.</span>
+        <span data-zh>携手海南领先的医院与科研机构,交付首批真实世界证据研究与分析项目。</span>
+      </p>
+    </div>
+    <div class="chapter">
+      <div class="chapter-tag"><span class="dot"></span><span>Chapter 03</span></div>
+      <h3><span data-en>National Reach</span><span data-zh>全国触达</span></h3>
+      <div class="chapter-meta">
+        <span data-en>Across China · Into ASEAN</span>
+        <span data-zh>遍及中国 · 走向东盟</span>
+      </div>
+      <p>
+        <span data-en>Expanding research engagements responsibly across provinces and into ASEAN markets, with every study guided by the same governance principles.</span>
+        <span data-zh>负责任地将研究合作拓展至各省份及东盟市场,每一项研究均遵循相同的治理原则。</span>
+      </p>
+    </div>
+    <div class="chapter">
+      <div class="chapter-tag"><span class="dot"></span><span>Chapter 04</span></div>
+      <h3><span data-en>Global Standard</span><span data-zh>全球标准</span></h3>
+      <div class="chapter-meta">
+        <span data-en>A trusted voice in evidence</span>
+        <span data-zh>证据领域的可信声音</span>
+      </div>
+      <p>
+        <span data-en>Becoming a trusted source of real-world evidence accepted by leading international regulators and shaping global care.</span>
+        <span data-zh>成为获全球主流监管机构认可的可信真实世界证据来源,塑造全球医疗实践。</span>
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- VOICE / TESTIMONIAL-STYLE QUOTE -->
+<section class="voice-band">
+  <div class="voice-quote">
+    <span data-en>"In medicine, a small study tells you what <em>might</em> be true. A study at scale tells you what <em>is</em>."</span>
+    <span data-zh>"在医学中,小型研究告诉你<em>可能</em>为真;规模化研究告诉你<em>确实</em>为真。"</span>
+  </div>
+  <div class="voice-rule"></div>
+  <div class="voice-attrib">
+    <span data-en>Founding Principle · The Statistical Case for Scale</span>
+    <span data-zh>立基原则 · 规模化的统计学价值</span>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-band" id="contact">
+  <div class="eyebrow">
+    <span class="rule"></span>
+    <span class="num"><span class="acc">08</span><span data-en>Contact</span><span data-zh>联系我们</span></span>
+  </div>
+  <h2>
+    <span data-en>Let's <em>build</em> something together.</span>
+    <span data-zh>让我们一起<em>构建</em>。</span>
+  </h2>
+  <p class="lede">
+    <span data-en>For health systems, research partners, life sciences companies, and policy stakeholders interested in working with us — we'd love to hear from you.</span>
+    <span data-zh>诚邀有意与我们合作的医疗体系、科研机构、生命科学企业及政策相关方——期待您的来信。</span>
+  </p>
+
+  <div class="contact-grid">
+    <div class="contact-info">
+      <div class="contact-info-item">
+        <h4><span data-en>Operating Base</span><span data-zh>运营基地</span></h4>
+        <p><span data-en>Boao Lecheng International Medical Tourism Pilot Zone, Hainan Free Trade Port, PRC</span><span data-zh>中国 · 海南自由贸易港 · 博鳌乐城国际医疗旅游先行区</span></p>
+      </div>
+      <div class="contact-info-item">
+        <h4><span data-en>International Office</span><span data-zh>国际办公</span></h4>
+        <p><span data-en>Passion Venture Capital · Singapore</span><span data-zh>Passion Venture Capital · 新加坡</span></p>
+      </div>
+      <div class="contact-info-item">
+        <h4><span data-en>Enquiries</span><span data-zh>联系邮箱</span></h4>
+        <p><a href="mailto:enquiries@passion-venture.com">enquiries@passion-venture.com</a></p>
+      </div>
+    </div>
+
+    <form class="contact-form" id="maad-form" action="https://formspree.io/f/mqejnjjv" method="POST" onsubmit="return submitForm(event)">
+      <!-- Hidden routing fields: form-relay services (Formspree, etc.) read these to direct mail -->
+      <input type="hidden" name="_to" value="enquiries@passion-venture.com"/>
+      <input type="hidden" name="_subject" value="MAAD Website Enquiry"/>
+      <input type="hidden" name="_replyto" id="replyto-field"/>
+
+      <div class="form-row">
+        <div class="form-field">
+          <label data-en>First Name</label>
+          <label data-zh>名</label>
+          <input type="text" name="firstName" required placeholder="Jane"/>
+        </div>
+        <div class="form-field">
+          <label data-en>Last Name</label>
+          <label data-zh>姓</label>
+          <input type="text" name="lastName" required placeholder="Smith"/>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-field">
+          <label data-en>Email</label>
+          <label data-zh>邮箱</label>
+          <input type="email" name="email" required placeholder="jane@company.com"/>
+        </div>
+        <div class="form-field">
+          <label data-en>Organisation</label>
+          <label data-zh>机构</label>
+          <input type="text" name="org" placeholder="Your organisation"/>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-field full">
+          <label data-en>I'm interested in...</label>
+          <label data-zh>我感兴趣的领域</label>
+          <select name="interest">
+            <option value="" data-en="">Select an area</option>
+            <option value="" data-zh="">请选择</option>
+            <option data-en value="hospital-partnership">Hospital partnership</option>
+            <option data-zh value="hospital-partnership">医院合作</option>
+            <option data-en value="research">Research collaboration</option>
+            <option data-zh value="research">科研合作</option>
+            <option data-en value="pharma">Pharma / biotech engagement</option>
+            <option data-zh value="pharma">药企 / 生物科技合作</option>
+            <option data-en value="policy">Policy & regulatory</option>
+            <option data-zh value="policy">政策与监管</option>
+            <option data-en value="media">Media & press</option>
+            <option data-zh value="media">媒体采访</option>
+            <option data-en value="other">Other</option>
+            <option data-zh value="other">其他</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-field full">
+          <label data-en>Message</label>
+          <label data-zh>留言</label>
+          <textarea name="message" placeholder="Tell us a little about what you'd like to explore."></textarea>
+        </div>
+      </div>
+      <button type="submit">
+        <span data-en>Send Message</span>
+        <span data-zh>发送讯息</span>
+        <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </button>
+      <div class="form-status" id="form-status">
+        <span data-en>Thank you. We'll be in touch shortly.</span>
+        <span data-zh>感谢您的联系,我们会尽快回复。</span>
+      </div>
+      <div class="form-status" id="form-status-error">
+        <span data-en>Sorry, the form couldn't send. Please email us directly.</span>
+        <span data-zh>抱歉,表单发送失败,请直接发送邮件给我们。</span>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>
+        <span data-en>Meishi Alberta Advanced <em>Diagnostics</em></span>
+        <span data-zh>Meishi Alberta Advanced <em>Diagnostics</em></span>
+      </h3>
+      <p>
+        <span data-en>A China–Canada initiative generating real-world evidence and analytic insight from Hainan's regulated health data — for partners, regulators, and researchers around the world.</span>
+        <span data-zh>一项中加合作发起的事业,基于海南受监管的健康数据,为全球合作伙伴、监管机构与科研人员生成真实世界证据与分析洞察。</span>
+      </p>
+    </div>
+
+    <div class="footer-col">
+      <h4><span data-en>Explore</span><span data-zh>了解</span></h4>
+      <ul>
+        <li><a href="#mission" data-en>Our Mission</a><a href="#mission" data-zh>使命</a></li>
+        <li><a href="#programs" data-en>Programs</a><a href="#programs" data-zh>业务</a></li>
+        <li><a href="#engine" data-en>Platform</a><a href="#engine" data-zh>平台</a></li>
+        <li><a href="#vision" data-en>Vision</a><a href="#vision" data-zh>愿景</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4><span data-en>Connect</span><span data-zh>联系</span></h4>
+      <ul>
+        <li><a href="#contact" data-en>Get in touch</a><a href="#contact" data-zh>联系我们</a></li>
+        <li><a href="mailto:enquiries@passion-venture.com" data-en>enquiries@passion-venture.com</a><a href="mailto:enquiries@passion-venture.com" data-zh>enquiries@passion-venture.com</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4><span data-en>Partners</span><span data-zh>合作伙伴</span></h4>
+      <ul>
+        <li><a href="#" data-en>Passion Venture Capital</a><a href="#" data-zh>Passion Venture Capital</a></li>
+        <li><a href="#" data-en>Alberta Centre for Advanced Diagnostics</a><a href="#" data-zh>Alberta Centre for Advanced Diagnostics</a></li>
+        <li><a href="#" data-en>Hainan Free Trade Port</a><a href="#" data-zh>海南自由贸易港</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-base">
+    <div>
+      <span data-en>© 2026 Meishi Alberta Advanced Diagnostics, Co., Ltd. All rights reserved.</span>
+      <span data-zh>© 2026 Meishi Alberta Advanced Diagnostics, Co., Ltd. 版权所有</span>
+    </div>
+    <div class="footer-legal">
+      <a href="#" data-en>Privacy</a><a href="#" data-zh>隐私政策</a>
+      <a href="#" data-en>Terms</a><a href="#" data-zh>使用条款</a>
+      <a href="#" data-en>Data Governance</a><a href="#" data-zh>数据治理</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Lang toggle
+  const btnEn = document.getElementById('btn-en');
+  const btnZh = document.getElementById('btn-zh');
+  btnEn.addEventListener('click', () => {
+    document.body.classList.remove('zh');
+    btnEn.classList.add('active');
+    btnZh.classList.remove('active');
+  });
+  btnZh.addEventListener('click', () => {
+    document.body.classList.add('zh');
+    btnZh.classList.add('active');
+    btnEn.classList.remove('active');
+  });
+
+  // Pillar interaction
+  const pillars = document.querySelectorAll('.pillar');
+  pillars.forEach(p => {
+    p.addEventListener('mouseenter', () => {
+      pillars.forEach(x => x.classList.remove('active'));
+      p.classList.add('active');
+    });
+    p.addEventListener('click', () => {
+      pillars.forEach(x => x.classList.remove('active'));
+      p.classList.add('active');
+    });
+  });
+
+  // Reveal on scroll
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('section, .partners-strip').forEach(el => {
+    el.classList.add('reveal');
+    io.observe(el);
+  });
+
+  // Contact form — submits to form-relay (Formspree), mailto: fallback on failure.
+  // Recipient: enquiries@passion-venture.com
+  // Set the Formspree form ID below before deploying. Leaving as placeholder triggers mailto fallback.
+  const FORM_RELAY_ID = 'mqejnjjv'; // live Formspree form ID
+  const MAIL_RECIPIENTS = ['enquiries@passion-venture.com'];
+
+  function buildMailtoLink(data) {
+    const subject = encodeURIComponent('MAAD Website Enquiry — ' + (data.firstName || '') + ' ' + (data.lastName || ''));
+    const lines = [
+      'Name: ' + (data.firstName || '') + ' ' + (data.lastName || ''),
+      'Email: ' + (data.email || ''),
+      'Organisation: ' + (data.org || ''),
+      'Interest: ' + (data.interest || ''),
+      '',
+      'Message:',
+      (data.message || '')
+    ];
+    const body = encodeURIComponent(lines.join('\n'));
+    return 'mailto:' + MAIL_RECIPIENTS.join(',') + '?subject=' + subject + '&body=' + body;
+  }
+
+  async function submitForm(event) {
+    event.preventDefault();
+    const form = document.getElementById('maad-form');
+    const statusOk = document.getElementById('form-status');
+    const statusErr = document.getElementById('form-status-error');
+    statusOk.classList.remove('success');
+    statusErr.classList.remove('error');
+
+    const formData = new FormData(form);
+    const data = Object.fromEntries(formData.entries());
+
+    // Mirror the visitor's email into _replyto so the form-relay reply-to is set correctly.
+    const replyto = document.getElementById('replyto-field');
+    if (replyto) replyto.value = data.email || '';
+
+    // If the form ID is still the placeholder, skip fetch and go straight to mailto.
+    if (FORM_RELAY_ID === '[FORM_ID]') {
+      window.location.href = buildMailtoLink(data);
+      statusOk.classList.add('success');
+      form.reset();
+      setTimeout(() => statusOk.classList.remove('success'), 6000);
+      return false;
+    }
+
+    try {
+      const response = await fetch(form.action, {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { 'Accept': 'application/json' }
+      });
+      if (response.ok) {
+        statusOk.classList.add('success');
+        form.reset();
+        setTimeout(() => statusOk.classList.remove('success'), 6000);
+      } else {
+        throw new Error('Submission failed');
+      }
+    } catch (err) {
+      statusErr.classList.add('error');
+      // Add a clickable mailto link into the error message
+      const mailto = buildMailtoLink(data);
+      const enSpan = statusErr.querySelector('[data-en]');
+      const zhSpan = statusErr.querySelector('[data-zh]');
+      if (enSpan) enSpan.innerHTML = "Sorry, the form couldn't send. Please <a href=\"" + mailto + "\">email us directly</a>.";
+      if (zhSpan) zhSpan.innerHTML = "抱歉,表单发送失败,请<a href=\"" + mailto + "\">直接发送邮件</a>。";
+    }
+    return false;
+  }
+</script>
+
+</body>
+</html>
